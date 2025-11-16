@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Materi Pembelajaran PPKN</title>
+    <!-- Memuat Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Menggunakan font Inter */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Menambahkan transisi yang mulus untuk pergantian halaman */
+        .page-content {
+            transition: opacity 0.3s ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 antialiased">
+
+    <!-- Kontainer Utama -->
+    <div class="container mx-auto min-h-screen p-4 md:p-8">
+
+        <!-- ======================================= -->
+        <!-- Halaman Utama (Landing Page)          -->
+        <!-- ======================================= -->
+        <div id="page-landing" class="page-content min-h-[80vh] flex flex-col items-center justify-center text-center">
+            <!-- Logo Garuda (SVG Disematkan) -->
+            <svg
+                class="w-40 h-40 md:w-48 md:h-48 text-yellow-500 drop-shadow-lg"
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 200 200"
+                fill="currentColor"
+                role="img"
+                aria-label="Logo Garuda"
+            >
+                <!-- Ini adalah SVG placeholder yang menyerupai Garuda/Elang untuk estetika -->
+                <path d="M100 0C80 0 60 10 50 20C40 30 30 40 20 50C10 60 0 80 0 100C0 120 10 140 20 150C30 160 40 170 50 180C60 190 80 200 100 200C120 200 140 190 150 180C160 170 170 160 180 150C190 140 200 120 200 100C200 80 190 60 180 50C170 40 160 30 150 20C140 10 120 0 100 0ZM100 20C115 20 130 30 140 40C150 50 160 65 160 80C160 90 155 100 150 110C145 120 140 130 140 140C140 155 130 170 115 175C110 177 105 178 100 178C95 178 90 177 85 175C70 170 60 155 60 140C60 130 55 120 50 110C45 100 40 90 40 80C40 65 50 50 60 40C70 30 85 20 100 20Z M100 50C90 50 80 60 80 70C80 80 90 90 100 90C110 90 120 80 120 70C120 60 110 50 100 50Z M100 100C80 100 65 115 65 135C65 145 70 155 80 160C90 165 110 165 120 160C130 155 135 145 135 135C135 115 120 100 100 100Z" />
+            </svg>
+
+            <h1 class="text-4xl md:text-6xl font-extrabold text-gray-800 mt-6">PANCASILA</h1>
+            <p class="text-lg md:text-xl text-gray-500 mt-2">Desain by Andri Tri Cahyono</p>
+
+            <button
+                onclick="showPage('page-home')"
+                class="mt-10 bg-[#FF0060] text-white font-bold text-lg py-3 px-8 rounded-lg shadow-lg transform transition-all duration-300 hover:scale-105 hover:shadow-xl"
+            >
+                Masuk
+            </button>
+        </div>
+
+        <!-- ======================================= -->
+        <!-- Halaman Home (Menu)                   -->
+        <!-- ======================================= -->
+        <div id="page-home" class="page-content hidden min-h-screen">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-10">Menu Home</h2>
+
+            <!-- Grid Menu -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+                <!-- Menu: Pembukaan UUD 1945 -->
+                <div
+                    onclick="showPage('page-uud')"
+                    class="bg-[#0079FF] text-white p-6 rounded-lg shadow-lg cursor-pointer transform transition-transform duration-300 hover:scale-105"
+                >
+                    <div class="flex flex-col items-center text-center">
+                        <!-- Ikon Buku/UUD -->
+                        <svg class="w-16 h-16 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>
+                        <h3 class="text-2xl font-bold">Pembukaan UUD 1945</h3>
+                    </div>
+                </div>
+
+                <!-- Menu: Pancasila -->
+                <div
+                    onclick="showPage('page-pancasila')"
+                    class="bg-[#F6FA70] text-gray-800 p-6 rounded-lg shadow-lg cursor-pointer transform transition-transform duration-300 hover:scale-105"
+                >
+                    <div class="flex flex-col items-center text-center">
+                        <!-- Ikon Perisai/Pancasila -->
+                        <svg class="w-16 h-16 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                        <h3 class="text-2xl font-bold">Pancasila</h3>
+                    </div>
+                </div>
+
+                <!-- Menu: Sejarah -->
+                <div
+                    onclick="showPage('page-sejarah')"
+                    class="bg-[#0079FF] text-white p-6 rounded-lg shadow-lg cursor-pointer transform transition-transform duration-300 hover:scale-105"
+                >
+                    <div class="flex flex-col items-center text-center">
+                        <!-- Ikon Sejarah/Globe -->
+                        <svg class="w-16 h-16 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2h10a2 2 0 002-2v-1a2 2 0 012-2h1.945M7.7 9a3 3 0 013-3h.6a3 3 0 013 3v4.5a3 3 0 01-3 3h-.6a3 3 0 01-3-3V9z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 01-3-3V9m0 0a3 3 0 00-3 3v.5M15 12v.5a3 3 0 01-3 3H9m0 0a3 3 0 01-3-3V9m0 0a3 3 0 003 3h.5M9 12v.5a3 3 0 003 3h.6a3 3 0 003-3V9A3 3 0 0012 6v0"></path></svg>
+                        <h3 class="text-2xl font-bold">Sejarah Perkembangan Indonesia</h3>
+                    </div>
+                </div>
+
+                <!-- Menu: Latihan Soal -->
+                <div
+                    onclick="showPage('page-latihan')"
+                    class="bg-[#F6FA70] text-gray-800 p-6 rounded-lg shadow-lg cursor-pointer transform transition-transform duration-300 hover:scale-105"
+                >
+                    <div class="flex flex-col items-center text-center">
+                        <!-- Ikon Latihan/Pena -->
+                        <svg class="w-16 h-16 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"></path></svg>
+                        <h3 class="text-2xl font-bold">Latihan Soal</h3>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tombol Kembali -->
+            <div class="text-center mt-12">
+                <button
+                    onclick="showPage('page-landing')"
+                    class="bg-gray-500 text-white font-bold py-2 px-6 rounded-lg shadow-md hover:bg-gray-600 transition-colors"
+                >
+                    Kembali ke Halaman Utama
+                </button>
+            </div>
+        </div>
+
+        <!-- ======================================= -->
+        <!-- Halaman Konten: Pembukaan UUD 1945    -->
+        <!-- ======================================= -->
+        <div id="page-uud" class="page-content hidden">
+            <!-- Tombol Navigasi Kembali -->
+            <button
+                onclick="showPage('page-home')"
+                class="mb-6 bg-blue-500 text-white font-bold py-2 px-4 rounded-lg shadow-md hover:bg-blue-600 transition-colors"
+            >
+                &larr; Kembali ke Home
+            </button>
+
+            <!-- Kontainer Konten -->
+            <div class="max-w-3xl mx-auto bg-white p-6 md:p-10 rounded-lg shadow-xl">
+                <h2 class="text-3xl font-bold text-gray-800 mb-6 text-center">
+                    Pembukaan Undang-Undang Dasar 1945
+                </h2>
+                
+                <!-- Teks materi yang Anda berikan -->
+                <div class="space-y-4 text-gray-700 text-base md:text-lg leading-relaxed">
+                    <p>
+                        <strong>“Bahwa</strong> sesungguhnya kemerdekaan itu ialah hak segala bangsa dan oleh sebab itu, maka penjajahan di atas dunia harus dihapuskan, karena tidak sesuai dengan perikemanusiaan dan perikeadilan.
+                    </p>
+                    <p>
+                        Dan perjuangan kemerdekaan Indonesia telah sampailah kepada saat yang berbahagia dengan terbentuknya Pemerintah Negara Indonesia yang merdeka, yang berkedaulatan rakyat, lahir dari rahim rakyat dan berdasarkan kepada: Ketuhanan Yang Maha Esa, kemanusiaan yang adil dan beradab, persatuan Indonesia, dan kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan, serta dengan mewujudkan suatu keadilan sosial bagi seluruh rakyat Indonesia.
+                    </p>
+                    <p>
+                        Atas berkat rahmat Allah Yang Maha Kuasa dan dengan didorongkan oleh keinginan luhur, supaya berkehidupan kebangsaan yang bebas, maka rakyat Indonesia menyatakan dengan ini kemerdekaannya.
+                    </p>
+                    <p>
+                        Kemudian daripada itu untuk membentuk suatu Pemerintah Negara Indonesia yang melindungi segenap bangsa Indonesia dan seluruh tumpah darah Indonesia, dan untuk memajukan kesejahteraan umum, mencerdaskan kehidupan bangsa, dan ikut melaksanakan ketertiban dunia yang berdasarkan kemerdekaan, perdamaian abadi dan keadilan sosial, maka disusunlah Kemerdekaan Kebangsaan Indonesia itu dalam suatu Undang-Undang Dasar Negara Indonesia, yang terbentuk dalam suatu susunan Negara Republik Indonesia yang berkedaulatan rakyat dengan berdasar kepada: Ketuhanan Yang Maha Esa, Kemanusiaan yang adil dan beradab, Persatuan Indonesia, dan Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan.”
+                    </p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- ======================================= -->
+        <!-- Halaman Konten: Pancasila             -->
+        <!-- ======================================= -->
+        <div id="page-pancasila" class="page-content hidden">
+            <!-- Tombol Navigasi Kembali -->
+            <button
+                onclick="showPage('page-home')"
+                class="mb-6 bg-blue-500 text-white font-bold py-2 px-4 rounded-lg shadow-md hover:bg-blue-600 transition-colors"
+            >
+                &larr; Kembali ke Home
+            </button>
+
+            <!-- Kontainer Konten -->
+            <div class="max-w-3xl mx-auto bg-white p-6 md:p-10 rounded-lg shadow-xl">
+                <h2 class="text-3xl font-bold text-gray-800 mb-6 text-center">
+                    Sila-Sila Dalam Pancasila
+                </h2>
+                
+                <!-- Teks materi yang Anda berikan -->
+                <ol class="list-decimal list-inside space-y-6 text-gray-700">
+                    <!-- Sila 1 -->
+                    <li class="text-lg">
+                        <strong class="font-bold text-gray-800">Ketuhanan Yang Maha Esa</strong>
+                        <ul class="list-disc list-inside ml-6 mt-2 space-y-1 text-base md:text-lg">
+                            <li><strong>Makna:</strong> Mengakui dan menghormati Tuhan sesuai agama masing-masing.</li>
+                            <li><strong>Dalam kehidupan:</strong> Menjalankan ibadah, toleransi antaragama, berperilaku jujur dan berakhlak baik.</li>
+                        </ul>
+                    </li>
+                    
+                    <!-- Sila 2 -->
+                    <li class="text-lg">
+                        <strong class="font-bold text-gray-800">Kemanusiaan yang Adil dan Beradab</strong>
+                        <ul class="list-disc list-inside ml-6 mt-2 space-y-1 text-base md:text-lg">
+                            <li><strong>Makna:</strong> Menghargai hak asasi manusia, bersikap adil, menghormati orang lain.</li>
+                            <li><strong>Dalam kehidupan:</strong> Membantu sesama, menolak kekerasan, menjaga persaudaraan.</li>
+                        </ul>
+                    </li>
+                    
+                    <!-- Sila 3 -->
+                    <li class="text-lg">
+                        <strong class="font-bold text-gray-800">Persatuan Indonesia</strong>
+                        <ul class="list-disc list-inside ml-6 mt-2 space-y-1 text-base md:text-lg">
+                            <li><strong>Makna:</strong> Menjaga persatuan dan kesatuan bangsa, mengutamakan kepentingan bangsa di atas kepentingan pribadi atau kelompok.</li>
+                            <li><strong>Dalam kehidupan:</strong> Menjaga kerukunan antarwarga, menolak perpecahan, cinta tanah air.</li>
+                        </ul>
+                    </li>
+
+                    <!-- Sila 4 -->
+                    <li class="text-lg">
+                        <strong class="font-bold text-gray-800">Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan</strong>
+                        <ul class="list-disc list-inside ml-6 mt-2 space-y-1 text-base md:text-lg">
+                            <li><strong>Makna:</strong> Mengutamakan musyawarah untuk mencapai mufakat dalam mengambil keputusan.</li>
+                            <li><strong>Dalam kehidupan:</strong> Menghargai pendapat orang lain, ikut serta dalam proses demokrasi, mengutamakan kepentingan bersama.</li>
+                        </ul>
+                    </li>
+                    
+                    <!-- Sila 5 -->
+                    <li class="text-lg">
+                        <strong class="font-bold text-gray-800">Keadilan Sosial bagi Seluruh Rakyat Indonesia</strong>
+                        <ul class="list-disc list-inside ml-6 mt-2 space-y-1 text-base md:text-lg">
+                            <li><strong>Makna:</strong> Membawa kesejahteraan bagi seluruh rakyat Indonesia tanpa diskriminasi.</li>
+                            <li><strong>Dalam kehidupan:</strong> Membantu yang kurang mampu, menegakkan hukum secara adil, menolak eksploitasi atau ketidakadilan.</li>
+                        </ul>
+                    </li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- ======================================= -->
+        <!-- Halaman Konten: Sejarah Indonesia     -->
+        <!-- ======================================= -->
+        <div id="page-sejarah" class="page-content hidden">
+            <!-- Tombol Navigasi Kembali -->
+            <button
+                onclick="showPage('page-home')"
+                class="mb-6 bg-blue-500 text-white font-bold py-2 px-4 rounded-lg shadow-md hover:bg-blue-600 transition-colors"
+            >
+                &larr; Kembali ke Home
+            </button>
+            
+            <!-- Kontainer Konten -->
+            <div class="max-w-3xl mx-auto bg-white p-6 md:p-10 rounded-lg shadow-xl">
+                <h2 class="text-3xl font-bold text-gray-800 mb-6 text-center">
+                    Perkembangan Sejarah Indonesia dari Zaman ke Zaman
+                </h2>
+                
+                <!-- Teks materi yang Anda berikan -->
+                <ol class="list-decimal list-outside space-y-6 text-gray-700 ml-5">
+                    <!-- 1. Prasejarah -->
+                    <li class="text-lg">
+                        <strong class="font-bold text-gray-800">Masa Prasejarah</strong>
+                        <p class="mt-2 text-base md:text-lg leading-relaxed">
+                            Masa prasejarah merupakan periode awal kehidupan manusia di wilayah Indonesia, sebelum ditemukan catatan tertulis. Pada masa ini, manusia hidup secara nomaden, berburu, meramu, dan kemudian belajar bercocok tanam. Masyarakat mulai membuat alat-alat dari batu, tulang, dan kayu, serta membangun tempat tinggal sederhana. Penemuan arkeologis seperti kapak batu, dolmen, menhir, dan lukisan gua (misalnya di Leang-Leang, Sulawesi) menjadi bukti awal peradaban manusia Indonesia. Masa prasejarah dibagi menjadi beberapa periode: Paleolitikum, Mesolitikum, Neolitikum, dan Zaman Logam, masing-masing menunjukkan tingkat perkembangan alat dan kehidupan sosial yang berbeda.
+                        </p>
+                    </li>
+                    
+                    <!-- 2. Hindu-Buddha -->
+                    <li class="text-lg">
+                        <strong class="font-bold text-gray-800">Masa Pengaruh Hindu-Buddha (sekitar abad ke-4 hingga ke-15)</strong>
+                        <p class="mt-2 text-base md:text-lg leading-relaxed">
+                            Pada periode ini, pengaruh kebudayaan dan agama Hindu-Buddha masuk ke Indonesia melalui jalur perdagangan dengan India. Terbentuk kerajaan-kerajaan besar seperti Kutai, Tarumanegara, Sriwijaya, dan Majapahit. Sriwijaya terkenal sebagai kerajaan maritim yang menguasai perdagangan di Selat Malaka, sedangkan Majapahit menjadi kerajaan agraris dan maritim yang sangat berpengaruh di Nusantara. Periode ini ditandai dengan sistem kerajaan, pembagian sosial, serta pembangunan candi dan prasasti. Contohnya adalah Candi Borobudur, Candi Prambanan, dan kitab Negarakertagama. Budaya, seni, agama, dan sistem pemerintahan pada masa ini menjadi fondasi penting perkembangan sejarah Indonesia.
+                        </p>
+                    </li>
+                    
+                    <!-- 3. Islam -->
+                    <li class="text-lg">
+                        <strong class="font-bold text-gray-800">Masa Pengaruh Islam (sekitar abad ke-15 hingga ke-17)</strong>
+                        <p class="mt-2 text-base md:text-lg leading-relaxed">
+                            Mulai abad ke-15, Islam menyebar ke kepulauan Indonesia, terutama melalui perdagangan di pesisir Sumatera, Jawa, dan Sulawesi. Muncul kesultanan-kesultanan baru seperti Samudra Pasai, Demak, Banten, Aceh, dan Mataram Islam yang menggantikan sebagian kekuasaan kerajaan Hindu-Buddha. Islam memengaruhi kehidupan sosial, hukum, pendidikan, dan kebudayaan. Pesantren mulai berdiri sebagai pusat pendidikan, sementara perdagangan maritim terus berkembang. Penyebaran Islam juga mengubah pola pemerintahan kerajaan, menekankan nilai-nilai keadilan dan musyawarah dalam kepemimpinan.
+                        </p>
+                    </li>
+
+                    <!-- 4. Penjajahan -->
+                    <li class="text-lg">
+                        <strong class="font-bold text-gray-800">Masa Penjajahan dan Kolonialisme (sekitar abad ke-17 hingga 1945)</strong>
+                        <p class="mt-2 text-base md:text-lg leading-relaxed">
+                            Pada periode ini, bangsa-bangsa Eropa seperti Portugis, Spanyol, Belanda, dan Inggris mulai datang ke Nusantara. Kedatangan Belanda melalui VOC (Vereenigde Oostindische Compagnie) menandai awal kolonialisme yang kemudian berkembang menjadi Hindia Belanda. Eksploitasi sumber daya alam dan monopoli perdagangan menjadi ciri utama masa ini. Terjadi perlawanan dari rakyat dan kerajaan lokal, misalnya Perang Diponegoro di Jawa Tengah dan perlawanan Sultan Hasanuddin di Makassar. Masa ini juga menjadi periode lahirnya kesadaran nasional, meskipun kehidupan rakyat masih sangat terbatas oleh kekuasaan kolonial.
+                        </p>
+                    </li>
+                    
+                    <!-- 5. Pergerakan Nasional -->
+                    <li class="text-lg">
+                        <strong class="font-bold text-gray-800">Masa Pergerakan Nasional (sekitar 1908-1945)</strong>
+                        <p class="mt-2 text-base md:text-lg leading-relaxed">
+                            Periode pergerakan nasional ditandai dengan munculnya organisasi-organisasi modern seperti Budi Utomo (1908), Sarekat Islam, dan Indische Partij. Tujuan organisasi ini adalah meningkatkan kesadaran rakyat akan pentingnya persatuan, pendidikan, dan perjuangan menuju kemerdekaan. Puncak pergerakan terjadi pada Sumpah Pemuda 1928, yang mengikrarkan satu tanah air, satu bangsa, dan satu bahasa Indonesia, sebagai simbol persatuan. Tokoh-tokoh penting pada masa ini antara lain Ir. Soekarno, Moh. Hatta, Tan Malaka, dan Ki Hajar Dewantara.
+                        </p>
+                    </li>
+
+                    <!-- 6. Pendudukan Jepang -->
+                    <li class="text-lg">
+                        <strong class="font-bold text-gray-800">Masa Pendudukan Jepang (1942-1945)</strong>
+                        <p class="mt-2 text-base md:text-lg leading-relaxed">
+                            Pada Perang Dunia II, Jepang menduduki Indonesia dan menggantikan kekuasaan Belanda. Pendudukan Jepang memicu munculnya pergerakan nasional yang lebih terstruktur. Meskipun rakyat dipaksa bekerja dan kondisi ekonomi memburuk, Jepang memberikan pelatihan militer dan organisasi pemuda, yang kemudian digunakan untuk mempersiapkan kemerdekaan Indonesia. Peristiwa penting pada masa ini termasuk Rengasdengklok (16 Agustus 1945) yang memaksa Soekarno-Hatta segera memproklamasikan kemerdekaan.
+                        </p>
+                    </li>
+                    
+                    <!-- 7. Mempertahankan Kemerdekaan -->
+                    <li class="text-lg">
+                        <strong class="font-bold text-gray-800">Masa Mempertahankan Kemerdekaan (1945-1949)</strong>
+                        <p class="mt-2 text-base md:text-lg leading-relaxed">
+                            Kemerdekaan Indonesia diproklamasikan pada 17 Agustus 1945 oleh Ir. Soekarno dan Moh. Hatta. Periode ini ditandai dengan perjuangan mempertahankan kemerdekaan dari agresi militer Belanda (Agresi Militer I & II). Diplomasi internasional dan pengakuan kedaulatan Indonesia menjadi fokus penting. Pada masa ini, Pancasila dan UUD 1945 ditegaskan sebagai dasar negara, dengan tujuan melindungi seluruh rakyat Indonesia dan memajukan kesejahteraan bangsa.
+                        </p>
+                    </li>
+
+                    <!-- 8. Orde Lama & Baru -->
+                    <li class="text-lg">
+                        <strong class="font-bold text-gray-800">Era Orde Lama dan Orde Baru (1945-1998)</strong>
+                        <p class="mt-2 text-base md:text-lg leading-relaxed">
+                            Setelah kemerdekaan, Indonesia mengalami beberapa periode pemerintahan:
+                        </p>
+                        <ul class="list-disc list-inside ml-6 mt-2 space-y-1 text-base md:text-lg">
+                            <li><strong>Demokrasi Liberal (1950-1959):</strong> Kebebasan politik berkembang, tetapi sering terjadi instabilitas pemerintahan.</li>
+                            <li><strong>Demokrasi Terpimpin (1959-1966):</strong> Presiden Soekarno memusatkan kekuasaan, menekankan persatuan dan stabilitas politik.</li>
+                            <li><strong>Orde Baru (1966-1998):</strong> Di bawah Presiden Soeharto, pembangunan ekonomi berjalan pesat, tetapi kebebasan politik dibatasi. Stabilitas politik dan pembangunan ekonomi menjadi prioritas utama.</li>
+                        </ul>
+                    </li>
+                    
+                    <!-- 9. Reformasi -->
+                    <li class="text-lg">
+                        <strong class="font-bold text-gray-800">Era Reformasi (1998 – Sekarang)</strong>
+                        <p class="mt-2 text-base md:text-lg leading-relaxed">
+                            Era Reformasi dimulai dengan jatuhnya rezim Orde Baru pada tahun 1998. Perubahan besar meliputi transisi menuju demokrasi yang lebih terbuka, pemilihan umum langsung, kebebasan pers, dan desentralisasi kekuasaan. Reformasi juga menekankan penghormatan terhadap hak asasi manusia, transparansi pemerintahan, dan pembangunan sosial-ekonomi yang berkeadilan. Era ini menegaskan kembali pentingnya demokrasi, persatuan bangsa, dan pemerataan kesejahteraan rakyat.
+                        </p>
+                    </li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- ======================================= -->
+        <!-- Halaman Konten: Latihan Soal          -->
+        <!-- ======================================= -->
+        <div id="page-latihan" class="page-content hidden">
+            <!-- Tombol Navigasi Kembali -->
+            <button
+                onclick="showPage('page-home')"
+                class="mb-6 bg-blue-500 text-white font-bold py-2 px-4 rounded-lg shadow-md hover:bg-blue-600 transition-colors"
+            >
+                &larr; Kembali ke Home
+            </button>
+            
+            <!-- Kontainer Konten -->
+            <div class="max-w-3xl mx-auto bg-white p-6 md:p-10 rounded-lg shadow-xl text-center">
+                <h2 class="text-3xl font-bold text-gray-800 mb-6">
+                    Latihan Soal
+                </h2>
+                
+                <p class="text-lg text-gray-700 mb-8">
+                    Klik tombol di bawah ini untuk memulai kuis. Kuis akan terbuka di tab baru pada browser Anda.
+                </p>
+
+                <button
+                    onclick="openQuiz()"
+                    class="bg-green-500 text-white font-bold text-lg py-3 px-8 rounded-lg shadow-lg transform transition-all duration-300 hover:scale-105 hover:shadow-xl"
+                >
+                    Mulai Kuis
+                </button>
+            </div>
+        </div>
+
+    </div> <!-- Penutup Kontainer Utama -->
+
+    <!-- JavaScript untuk Navigasi -->
+    <script>
+        // Fungsi untuk menampilkan halaman yang dipilih dan menyembunyikan yang lain
+        function showPage(pageId) {
+            // Sembunyikan semua halaman
+            document.querySelectorAll('.page-content').forEach(function(page) {
+                page.classList.add('hidden');
+                page.style.opacity = '0';
+            });
+
+            // Tampilkan halaman yang dipilih
+            const targetPage = document.getElementById(pageId);
+            if (targetPage) {
+                targetPage.classList.remove('hidden');
+                // Tambahkan sedikit delay agar transisi opacity terlihat
+                setTimeout(() => {
+                    targetPage.style.opacity = '1';
+                }, 50);
+            }
+
+            // Selalu scroll ke atas saat ganti halaman
+            window.scrollTo(0, 0);
+        }
+
+        // Fungsi untuk membuka kuis di tab baru
+        function openQuiz() {
+            // URL diambil dari src iframe yang Anda berikan
+            const quizUrl = 'https://wayground.com/embed/quiz/691960c0acc2ffe4a67c7352';
+            window.open(quizUrl, '_blank');
+        }
+
+        // Tampilkan halaman utama (landing page) saat pertama kali dimuat
+        document.addEventListener('DOMContentLoaded', function() {
+            showPage('page-landing');
+        });
+    </script>
+
+</body>
+</html>
